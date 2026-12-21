@@ -81,6 +81,11 @@ KEEP_INCS_FOR_FULL_BACKUPS=2 # Keep incremental backups for 2 full backup cycles
 VOLUME_SIZE=1024 # Size of backup volumes
 ```
 
+Bucket configuration:
+1. Enable versioning
+2. Setup a lifecycle rule that eventually deletes objects with a deletion marker
+3. Setup a user with the policy defined in [s3-policy.example.json](s3-policy.example.json) (fill in the arn for the bucket)
+
 See the [backup](home/core/backup.sh) and [restore](home/core/restore.sh) scripts for info on how these are used.
 
 #### Dynamic DNS Configuration (`home/core/env/ddns.env`)
