@@ -3,7 +3,7 @@ Description=Envoy container
 
 [Container]
 ContainerName=envoy
-Image=docker.io/envoyproxy/envoy:v1.28-latest
+Image=docker.io/envoyproxy/envoy:v1.40-latest
 AutoUpdate=registry
 Environment=ENVOY_UID=0
 Volume=/home/core/state/cert:/etc/envoy-certificates:z,ro
